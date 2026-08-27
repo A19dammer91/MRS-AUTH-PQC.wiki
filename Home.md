@@ -84,7 +84,7 @@ cargo bench --bench sampler_bench
 @misc{elissaoui2025forest,
   title  = {The Forest Analogy: Full Specification of the MRS-AUTH Cryptographic Framework},
   author = {Bilal El Issaoui},
-  year   = {2025},
+  year   = {2026},
   doi    = {10.5281/zenodo.21852606}
 }
 ```
